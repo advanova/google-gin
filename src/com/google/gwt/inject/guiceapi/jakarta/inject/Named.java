@@ -14,9 +14,9 @@
  * limitations under the License.
  */
 
-package javax.inject;
+package jakarta.inject;
 
-@javax.inject.Qualifier
+@jakarta.inject.Qualifier
 @java.lang.annotation.Documented
 @java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy.RUNTIME)
 public @interface Named {

@@ -23,7 +23,7 @@ import com.google.inject.TypeLiteral;
 import com.google.inject.assistedinject.Assisted;
 import com.google.inject.internal.ProviderMethod;
 
-import javax.inject.Provider;
+import jakarta.inject.Provider;
 
 import java.lang.reflect.Constructor;
 import java.util.Map;

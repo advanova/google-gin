@@ -34,7 +34,7 @@
     <pathelement path="${lib.dir}/aopalliance.jar"/>
     <pathelement path="${lib.dir}/gin.jar"/>
     <pathelement path="${lib.dir}/guice-snapshot.jar"/>
-    <pathelement path="${lib.dir}/javax.inject.jar" />
+    <pathelement path="${lib.dir}/jakarta.inject.jar" />
     <pathelement path="${lib.dir}/guice-assistedinject-snapshot.jar" />
     <pathelement path="${gwt.home}/gwt-user.jar"/>
   </path>

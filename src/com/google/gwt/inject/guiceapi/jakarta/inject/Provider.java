@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package javax.inject;
+package jakarta.inject;
 
 public interface Provider<T>   {
 

@@ -67,8 +67,8 @@
     <pathelement location="${basedir}/lib/aopalliance.jar"/>
   </path>
 
-  <path id="library.javax.inject.classpath">
-    <pathelement location="${basedir}/lib/javax.inject.jar"/>
+  <path id="library.jakarta.inject.classpath">
+    <pathelement location="${basedir}/lib/jakarta.inject.jar"/>
   </path>
 
   <path id="library.assistedinject.classpath">
@@ -92,7 +92,7 @@
     <path refid="library.gwt-dev.classpath"/>
     <path refid="library.aopalliance.classpath"/>
     <path refid="library.assistedinject.classpath"/>
-    <path refid="library.javax.inject.classpath"/>
+    <path refid="library.jakarta.inject.classpath"/>
   </path>
 
   <path id="gin.test.libs.classpath">
